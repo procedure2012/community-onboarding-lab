@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Dana Lee",
+    "email": "dana@example.com",
+    "interests": "I'd love to fix bugs and send a PR now and then."
+  },
+  {
+    "name": "Arun Patel",
+    "email": "arun@example.com",
+    "interests": "Interested in writing tutorials and improving the docs."
+  },
+  {
+    "name": "Bianca Rossi",
+    "email": "bianca@example.com",
+    "interests": "I do UX and can help redesign the UI and the logo."
+  },
+  {
+    "name": "Chen Wei",
+    "email": "chen@example.com",
+    "interests": "Happy to help organize meetups and welcome newcomers."
+  },
+  {
+    "name": "Amara Okafor",
+    "email": "amara@example.com",
+    "interests": "I want to develop new features and review code."
+  },
+  {
+    "name": "Bob Nystrom",
+    "email": "bob@example.com",
+    "interests": "I can translate the documentation into Swedish."
+  },
+  {
+    "name": "Zoe Kim",
+    "email": "zoe@example.com",
+    "interests": "Mostly want to hang out and answer questions on the forum."
+  },
+  {
+    "name": "Ivan Petrov",
+    "email": "ivan@example.com",
+    "interests": "Graphics and mockups for the new landing page."
+  }
+]
